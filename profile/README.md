@@ -4,8 +4,9 @@
 Our [transaction policy compiler](https://github.com/Uvori-Labs/uvori) turns rules like
 “receive at least 100 units” into checks that run inside the transaction.
 
-Planned ticker `$UVORI`. No official mint is published.
-Check [uvorilabs.com/token](https://uvorilabs.com/token) before trusting any listing.
+Official community token `$UVORI` · Solana mint
+`2sFJQEo8GypoySSHMo7przCMpDrNSGmyBCSeRTqzpump` ·
+[verify on uvorilabs.com/token](https://uvorilabs.com/token)
 
 [Source](https://github.com/Uvori-Labs/uvori) &nbsp;·&nbsp;
 [npm](https://www.npmjs.com/package/@uvori/sdk) &nbsp;·&nbsp;
